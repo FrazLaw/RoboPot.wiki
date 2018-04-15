@@ -13,4 +13,4 @@ Sensors used:
 - LSM303AGR (ST Microelectronics eCompass)
 - VL53L0X (ST Microelectronics Time-of-Flight Sensor)
 
-Hardware and software sections can be seen in the folders on the right hand side of the page. 
+Enjoy the Wiki!
