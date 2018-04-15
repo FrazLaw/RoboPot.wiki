@@ -11,7 +11,11 @@ In a team of three, we took one sensor each and made it work individually. Each 
 
 ### Positioning and Movement 
 
+To position the Robopot, the robot reads a text file within the raspberry pi server which the GUI has put a character into. This character is then converted into a set of coordinates and used to determine how many turns and lengths of the garden must be traveled. 
 
+This section of the Git goes into further [detail.](https://github.com/FrazLaw/RoboPot/tree/master/Robot).
+
+To output the required PWM signals to the L298 H-Bridge chip, a software PWM function from wiring Pi is used. This allows 4 pins of the Raspberry pi to be used as PWM which in turn allows the Left and Right motor to be used to turn forwards and backwards as required.
 
 ### The Web Based GUI
 
