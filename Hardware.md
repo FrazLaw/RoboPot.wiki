@@ -1,0 +1,3 @@
+## Hardware
+
+For our project, we created all of our own PCB designs using the University's internal PCB printing services. Simpler circuits can be created using veroboard and simple wiring. All components are easily sourced from farnell (http://uk.farnell.com/) or any other popular electronic components supplier. The PCB schematics are available in the [Hardware folder](https://github.com/FrazLaw/RoboPot/tree/master/Hardware) and can be seen in the front page of our repository. 
