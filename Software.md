@@ -17,6 +17,8 @@ This section of the Git goes into further [detail.](https://github.com/FrazLaw/R
 
 To output the required PWM signals to the L298 H-Bridge chip, a software PWM function from wiring Pi is used. This allows 4 pins of the Raspberry pi to be used as PWM which in turn allows the Left and Right motor to be used to turn forwards and backwards as required.
 
+This section of the Git goes into further detail on all robot [functionality.](https://github.com/FrazLaw/RoboPot/tree/master/Robot)
+
 ### The Web Based GUI
 
 The [GUI](https://github.com/FrazLaw/RoboPot/tree/master/GUI) used HTML and CSS for display as well as some basic AJAX (Asychronous JavaScript and XML) and PHP for client/server side scripting. The page worked by clicking a grid-button on the GUI which would write a corresponding character to a text file on the Pi which would be read via the main positioning program. The plants position would be calculated and then a predetermined path would be implemented in order to reach the final position. 
