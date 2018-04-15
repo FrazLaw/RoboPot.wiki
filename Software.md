@@ -19,3 +19,6 @@ The [GUI](https://github.com/FrazLaw/RoboPot/tree/master/GUI) used HTML and CSS 
 
 In reverse, the main program would constantly update a position text file which was also read by the web page to update the 4x4 grid on the web page with a different colour to show the plant's position. This was all carried out via AJAX initializing a PHP script to read/write to the files. More information is available in the GUI folder. 
 
+View of the web page:
+
+https://jsfiddle.net/FrazLaw/uL4w2nnj/1/
