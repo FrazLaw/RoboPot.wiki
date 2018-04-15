@@ -34,7 +34,9 @@ In a team of three, we took one sensor each and made it work individually. Each 
 
 ### The Web Based GUI
 
-The [GUI](https://github.com/FrazLaw/RoboPot/tree/master/GUI) used HTML and CSS for display as well as some basic AJAX (Asychronous JavaScript and XML) and PHP for server/client side scripting. 
+The [GUI](https://github.com/FrazLaw/RoboPot/tree/master/GUI) used HTML and CSS for display as well as some basic AJAX (Asychronous JavaScript and XML) and PHP for client/server side scripting. The page worked by clicking a grid-button on the GUI which would write a corresponding character to a text file on the Pi which would be read via the main positioning program. The plants position would be calculated and then a predetermined path would be implemented in order to reach the final position. 
+
+In reverse, the main program would constantly update a position text file which was also read by the web page to update the 4x4 grid on the web page with a different colour to show the plant's position. This was all carried out via AJAX initializing a PHP script to read/write to the files. More information is available in the GUI folder. 
 
 
 
