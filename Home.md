@@ -29,7 +29,8 @@ The software aspect of the project can be split up into three sections:
 In a team of three, we took one sensor each and made it work individually. Each person's code can be seen in their respective sensor folders: [magnetometer](https://github.com/FrazLaw/RoboPot/tree/master/Hardware), [light sensor](https://github.com/FrazLaw/RoboPot/tree/master/Sensors/Opt3001) and the [distance sensor](https://github.com/FrazLaw/RoboPot/tree/master/Sensors/Time-Of-Flight%20Sensor). Each sensor had its own difficulties such as the distance sensor requiring in-depth knowledge of the ST Microelectronics API and the magnetometer's tilt compensation.
 
 ### Positioning and Movement 
-
+</br>
+</br>
 ### The Web Based GUI
 
 The [GUI](https://github.com/FrazLaw/RoboPot/tree/master/GUI) used HTML and CSS for display as well as some basic AJAX (Asychronous JavaScript and XML) and PHP for server/client side scripting. 
